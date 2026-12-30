@@ -17,6 +17,10 @@
         android:title="Tréningy" />
 
     <item
+        android:id="@+id/nav_costs"
+        android:title="Náklady" />
+
+    <item
         android:id="@+id/nav_profile"
         android:title="Môj profil" />
 

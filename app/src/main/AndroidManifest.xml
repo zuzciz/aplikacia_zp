@@ -35,6 +35,11 @@
             android:name=".TrainingEditActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".CostActivity" android:exported="false" />
+        <activity
+            android:name=".CostEditActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
 
         <meta-data
             android:name="preloaded_fonts"

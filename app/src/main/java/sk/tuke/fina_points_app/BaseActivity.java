@@ -75,6 +75,11 @@ public abstract class BaseActivity extends AppCompatActivity {
                 drawerLayout.closeDrawers();
                 return true;
             }
+            else if (item.getItemId() == R.id.nav_costs) {
+                startActivity(new Intent(this, CostActivity.class));
+                drawerLayout.closeDrawers();
+                return true;
+            }
             else if (item.getItemId() == R.id.nav_profile) {
                 startActivity(new Intent(this, ProfileActivity.class));
                 drawerLayout.closeDrawers();
@@ -131,6 +136,7 @@ public abstract class BaseActivity extends AppCompatActivity {
         Menu menu = navigationView.getMenu();
         menu.findItem(R.id.nav_progress).setVisible(loggedIn);
         menu.findItem(R.id.nav_training).setVisible(loggedIn);
+        menu.findItem(R.id.nav_costs).setVisible(loggedIn);
         menu.findItem(R.id.nav_profile).setVisible(loggedIn);
         menu.findItem(R.id.nav_logout).setVisible(loggedIn);
         menu.findItem(R.id.nav_login).setVisible(!loggedIn);
